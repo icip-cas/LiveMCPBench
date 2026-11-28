@@ -48,7 +48,7 @@
             "Steps": "1. Retrieve character statistics data for Valorant\n2. Generate an enhancement program\n",
             "Number of steps": "2",
             "Tools": "1. valorant-characters-statistics",
-            "Number of tools": "2"
+            "Number of tools": "1"
         }
     },
     {
@@ -138,7 +138,7 @@
         "Annotator Metadata": {
             "Steps": "1. Retrieves publications and other references associated with a single clinical trial identified by its NCT ID\n2. Generate a markdown report\n3. Write it to the path",
             "Number of steps": "3",
-            "Tools": "1. trial_references\n2. write_file",
+            "Tools": "1. trial_references_getter\n2. write_file",
             "Number of tools": "2"
         }
     },
@@ -320,7 +320,7 @@
         "Annotator Metadata": {
             "Steps": "1. Find materials related to making PPT\n2. make a ppt and save it to the path",
             "Number of steps": "2",
-            "Tools": "1. ddg-search\n2. create_presentation\n3. add_slide\n4. save_presentation",
+            "Tools": "1. duckduckgo_web_search\n2. create_presentation\n3. add_slide\n4. save_presentation",
             "Number of tools": "4"
         }
     },
@@ -581,7 +581,7 @@
             "Steps": "1. Resolves the package name to a Context7-compatible library ID\n2. Fetches up-to-date documentation for a library using the library ID\n3. create the middleware \n4. write it to /root/code/middleware.ts",
             "Number of steps": "4",
             "Tools": "1. resolve-library-id\n2. get-library-docs\n3. write_file",
-            "Number of tools": "4"
+            "Number of tools": "3"
         }
     },
     {
@@ -593,7 +593,7 @@
         "Annotator Metadata": {
             "Steps": "1. Search for datasets on Data.gov\n2. Get details for the specific dataset\n3. Download the file use wget",
             "Number of steps": "3",
-            "Tools": "1. package_search\n2. package_show\n3. execute_command",
+            "Tools": "1. package_search\n2. package_show\n3. start_process",
             "Number of tools": "3"
         }
     },
@@ -632,7 +632,7 @@
         "Annotator Metadata": {
             "Steps": "1. check the versions",
             "Number of steps": "1",
-            "Tools": "1. get_maven_latest_version",
+            "Tools": "1. get_latest_release",
             "Number of tools": "1"
         }
     },
@@ -854,7 +854,7 @@
             "Steps": "1. navigate to the website through broswer\n2. fill the search box\n3. click the search button\n4. find the link",
             "Number of steps": "4",
             "Tools": "1. playwright_navigate\n2. playwright_screenshot\n3. playwright_get_visible_html\n4. playwright_fill\n5. playwright_click",
-            "Number of tools": "4"
+            "Number of tools": "5"
         }
     },
     {
@@ -1062,7 +1062,7 @@
             "Steps": "1. go to the shopping website like amazon\n2. search for the 34-inch curved monitor\n3. write a report about findings",
             "Number of steps": "3",
             "Tools": "1. playwright_navigate\n2. playwright_click\n3. playwright_fill\n4. playwright_get_visible_html",
-            "Number of tools": "3"
+            "Number of tools": "4"
         }
     },
     {
